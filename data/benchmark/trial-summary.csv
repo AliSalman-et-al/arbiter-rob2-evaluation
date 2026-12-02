@@ -1,0 +1,103 @@
+slug,meta_id,field,nct,assess_vs_label
+aarnoutse-2017,cid-rifampin,09 ID,NCT00760149,same (inferred)
+abbasi-2012,lrheum-lbp,10 Rheum,,same
+aboelfadl-2022,lrheum-lbp,10 Rheum,NCT03564106,same
+albert-2013,lrheum-lbp,10 Rheum,NCT00302796,same
+allen-2014,lneurol-neuropathic,04 Neuro,NCT00283842,same
+allsop-2014,lpsych-cannabinoids,05 Psych,,same (rating covers several outcomes)
+amini-2022,lneurol-neuropathic,04 Neuro,,same
+an-2021,bja-prehab,11 Surg,,different (inferred)
+apalla-2013,lneurol-neuropathic,04 Neuro,,same
+arezzo-2008,lneurol-neuropathic,04 Neuro,NCT00159679,same
+ascet,lancet-clopidogrel,01 GenMed,NCT00222261,different
+ashar-2022,lrheum-lbp,10 Rheum,NCT03294148,same
+atli-2005,lneurol-neuropathic,04 Neuro,,same
+attal-2016,lneurol-neuropathic,04 Neuro,NCT01251211,same
+attal-2021,lneurol-neuropathic,04 Neuro,NCT02010281,same
+award-1-2014,gastro-glp1,06 Gastro,NCT01064687,same (inferred)
+award-10-2018,gastro-glp1,06 Gastro,NCT02597049,same (inferred)
+award-chn3-2023,gastro-glp1,06 Gastro,NCT04591626,same (inferred)
+bagg-2022,lrheum-lbp,10 Rheum,,same
+baillard-2006,lrm-preox,07 PulmCC,,same
+baillard-2018,lrm-preox,07 PulmCC,NCT00472160,same
+banovic26-avatar-2024,jacc-avr,02 Cardio,NCT02436655,same (inferred)
+barratt-2024,cjasn-iga,14 Neph,NCT03841448,same (inferred)
+bausys-2023,bja-prehab,11 Surg,NCT04223401,same (inferred)
+becker-2015,hru-preconception,12 ObGyn,NCT02416960,partly
+beerendonk-1996,hru-preconception,12 ObGyn,,same
+beerendonk-1999,hru-preconception,12 ObGyn,,same
+bendix-1996,lrheum-lbp,10 Rheum,,different
+bendix-2000,lrheum-lbp,10 Rheum,,same
+bente-2014,bja-prehab,11 Surg,,unknown
+boedt-2023,hru-preconception,12 ObGyn,NCT03790449,same
+boeree-2017,cid-rifampin,09 ID,NCT01785186,same (inferred)
+cadet,lancet-clopidogrel,01 GenMed,,different
+canvas-program,jama-sglt2,01 GenMed (alternate),NCT01032629,same
+caprie,lancet-clopidogrel,01 GenMed,,partly
+castoldi-2020,ajsm-acl-leap,15 Ortho,,unknown
+chiba-2021,ajsm-acl-leap,15 Ortho,NCT02913404,unknown
+chua-2022,lrm-preox,07 PulmCC,NCT03396094,same
+clyman-2019,jamapeds-pda,13 Peds,NCT01958320,different (inferred)
+dapa-hf,jama-sglt2,01 GenMed (alternate),NCT03036124,same
+de-waal-2021,jamapeds-pda,13 Peds,,same (inferred)
+declare-timi-58,jama-sglt2,01 GenMed (alternate),NCT01730534,partly
+deliver,jama-sglt2,01 GenMed (alternate),NCT03619213,same
+dian-2018,cid-rifampin,09 ID,NCT02169882,same (inferred)
+duration-8-2016,gastro-glp1,06 Gastro,NCT02229396,same (inferred)
+einarsson-2017,hru-preconception,12 ObGyn,NCT01566929,same (rating covers several outcomes)
+el-khuffash-2021,jamapeds-pda,13 Peds,,different (inferred)
+elixa,lde-glp1,08 Endo,NCT01147250,partly (inferred)
+empa-reg-outcome,jama-sglt2,01 GenMed (alternate),NCT01131676,same
+emperor-preserved,jama-sglt2,01 GenMed (alternate),NCT03057951,same
+emperor-reduced,jama-sglt2,01 GenMed (alternate),NCT03057977,same
+envision,cjasn-iga,14 Neph,NCT04287985,same (inferred)
+espinos-2017,hru-preconception,12 ObGyn,NCT01952795,same (rating covers several outcomes)
+exscel,lde-glp1,08 Endo,NCT01144338,same (inferred)
+ferreira-2021,bja-prehab,11 Surg,NCT02938104,unknown
+fr-as-2018,gastro-glp1,06 Gastro,NCT03131687,same (inferred)
+frat-2019,lrm-preox,07 PulmCC,NCT02668458,same
+freeman-2020,lpsych-cannabinoids,05 Psych,NCT02044809,same
+fulop-2021,bja-prehab,11 Surg,NCT03758209,unknown
+getgoal-duo1-2013,gastro-glp1,06 Gastro,NCT00975286,same (inferred)
+getgoal-f1-2013,gastro-glp1,06 Gastro,NCT00763451,same (inferred)
+getgood-2020,ajsm-acl-leap,15 Ortho,NCT02018354,unknown
+gillis-2014,bja-prehab,11 Surg,NCT01356264,unknown
+grant-2017,bja-prehab,11 Surg,,unknown
+guitton-2019,lrm-preox,07 PulmCC,NCT02700321,same
+gupta-2024,jamapeds-pda,13 Peds,,same (inferred)
+hamido-2021,ajsm-acl-leap,15 Ortho,,unknown
+hanafiah-2022,hru-preconception,12 ObGyn,NCT02617693,same (rating covers several outcomes)
+harmony-outcomes,lde-glp1,08 Endo,NCT02465515,same (inferred)
+heemskerk-2016,cid-rifampin,09 ID,,same (inferred)
+hill-2017,lpsych-cannabinoids,05 Psych,NCT01347762,same
+host-exam,lancet-clopidogrel,01 GenMed,NCT02044250,different
+hundscheid-2022,jamapeds-pda,13 Peds,NCT02884219,partly (inferred)
+ibrahim-2017,ajsm-acl-leap,15 Ortho,,unknown
+jaber-2016,lrm-preox,07 PulmCC,NCT02530957,same
+jindani-2016,cid-rifampin,09 ID,,same (inferred)
+kang25-recovery-2020,jacc-avr,02 Cardio,NCT01161732,same (inferred)
+leader,lde-glp1,08 Endo,NCT01179048,same (inferred)
+levin-2011,lpsych-cannabinoids,05 Psych,NCT00217971,same
+levin-2016,lpsych-cannabinoids,05 Psych,NCT01020019,same
+lv-2023,cjasn-iga,14 Neph,NCT04291781,partly
+monaleesa-2,loncol-cdk46,03 Onc,NCT01958021,same (rating covers several outcomes)
+monaleesa-3,loncol-cdk46,03 Onc,NCT02422615,same (rating covers several outcomes)
+monaleesa-7,loncol-cdk46,03 Onc,NCT02278120,same (rating covers several outcomes)
+monarch-2,loncol-cdk46,03 Onc,NCT02107703,same (rating covers several outcomes)
+monarch-3,loncol-cdk46,03 Onc,NCT02246621,same (rating covers several outcomes)
+monarch-plus,loncol-cdk46,03 Onc,NCT02763566,same (rating covers several outcomes)
+nefigard,cjasn-iga,14 Neph,NCT03643965,same (inferred)
+paloma-2,loncol-cdk46,03 Onc,NCT01740427,same (rating covers several outcomes)
+pioneer-6,lde-glp1,08 Endo,NCT02692716,same (inferred)
+potsiurko-2022,jamapeds-pda,13 Peds,NCT03860428,same (inferred)
+rewind,lde-glp1,08 Endo,NCT01394952,same (inferred)
+rosen-2021,lrm-preox,07 PulmCC,,same
+sanctuary,cjasn-iga,14 Neph,NCT04564339,same (inferred)
+smart-choice-3,lancet-clopidogrel,01 GenMed,NCT04418479,same (inferred)
+stop-igan,cjasn-iga,14 Neph,NCT00554502,same (inferred)
+stopdapt-2,lancet-clopidogrel,01 GenMed,NCT02619760,different
+stopdapt-3,lancet-clopidogrel,01 GenMed,NCT04609111,partly
+sung-2020,jamapeds-pda,13 Peds,NCT02128191,different (inferred)
+sustain-6,lde-glp1,08 Endo,NCT01720446,same (inferred)
+testing,cjasn-iga,14 Neph,NCT01560052,same (inferred)
+vel-squez-2018,cid-rifampin,09 ID,NCT01408914,same (inferred)
